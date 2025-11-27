@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#b91c1c" />
+    <title>NUP SECURE</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/assets/manifest-DMc-D_ar.json" />
+    <link rel="apple-touch-icon" href="https://scontent.febb8-1.fna.fbcdn.net/v/t39.30808-6/523779750_1355080219310826_4416544675216385798_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=SBf9ys0diIgQ7kNvwHmCBVl&_nc_oc=AdlXwV9pOxgrHkjIH1nmjLetLUf6Lswk9mwX7269VHPphemj20Pbb97zmq59xxjnysw&_nc_zt=23&_nc_ht=scontent.febb8-1.fna&_nc_gid=bV3u6w4qyiYZlVywnkVsFw&oh=00_AfgvKKwFL4L0vXV53G4_2ADnAEEbVF1TutMbau7wsjg1TQ&oe=692DF16B" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Mobile-specific tweaks */
+      body {
+        -webkit-tap-highlight-color: transparent;
+        background-color: #f1f5f9;
+        overscroll-behavior-y: none; /* Prevent pull-to-refresh on mobile */
+      }
+      .scan-overlay {
+        background: linear-gradient(to bottom, rgba(0,0,0,0.5), transparent 20%, transparent 80%, rgba(0,0,0,0.5));
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "vite": "https://aistudiocdn.com/vite@^7.2.4",
+    "html2canvas": "https://aistudiocdn.com/html2canvas@^1.4.1",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1",
+    "jspdf": "https://aistudiocdn.com/jspdf@^3.0.4"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-CWCsoUV1.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(reg => console.log('SW Registered'))
+            .catch(err => console.log('SW Failed', err));
+        });
+      }
+    </script>
+  </body>
+</html>
